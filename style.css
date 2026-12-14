@@ -1,0 +1,18 @@
+h1{
+    color: red;
+    text-align: center;
+    font: 900;
+}
+
+h3{
+color: blue;
+font: 800;
+}
+
+p {
+  background-color: grey;
+}
+
+#dernier {
+  background-color: mediumvioletred;
+}
